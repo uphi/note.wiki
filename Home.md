@@ -1,1 +1,1 @@
-Welcome to the uphi.github.io wiki!
+Welcome to the UPHI wiki!
